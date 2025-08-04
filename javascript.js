@@ -1,6 +1,5 @@
 function unique(arr) {
-  /* your code */
-}
+ let result = [];
 
 let strings = ["Hare", "Krishna", "Hare", "Krishna",
   "Krishna", "Krishna", "Hare", "Hare", ":-O"
