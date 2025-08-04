@@ -1,6 +1,6 @@
 function unique(arr) {
  let result = [];
-  for (arr) {
+  for (str) {
     if (!result.includes(str)) {
    result.push(str);
 }
