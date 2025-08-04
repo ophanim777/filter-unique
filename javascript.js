@@ -1,7 +1,7 @@
 function unique(arr) {
  let result = [];
   for (arr) {
-    if (result.includes(str)) {
+    if (!result.includes(str)) {
    result.push(str);
 }
 }
